@@ -15,7 +15,7 @@ I'm doing an M.Sc. in AI at Alamein International University. I work on computer
 <a href="https://ahmedislamfarouk.github.io/Portfolio/#code">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/code-still.webp">
-    <img src="assets/code.webp" width="100%" alt="Seven towers above the clouds, each spelling a language in its lit windows: R, Java, TypeScript, Python, SQL, C++ and JavaScript. Beside them, what I build: models, robots and sensors, back ends, web apps, and running it all.">
+    <img src="assets/code.webp" width="100%" alt="Towers above the clouds spell what I use in their lit windows. Languages: Python, TypeScript, JavaScript, SQL, C++, Java and R. Tools: PyTorch, OpenCV, ROS 2, FastAPI, React, Next.js, Docker, Linux, AWS and Kafka.">
   </picture>
 </a>
 </p>
