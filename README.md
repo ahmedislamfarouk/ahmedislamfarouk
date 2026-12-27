@@ -7,9 +7,18 @@
 </a>
 </p>
 
-I'm doing an M.Sc. in AI at Alamein International University. I work on computer vision, and on drones that work as a team.
+I'm doing an M.Sc. in AI at Alamein International University. I work on computer vision, and on drones that work as a team. Mostly in Python.
 
 **[Fly through my portfolio](https://ahmedislamfarouk.github.io/Portfolio/)** &nbsp;&nbsp; [CV](https://ahmedislamfarouk.github.io/Portfolio/cv/) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/ahmed-islam-a92b20262) &nbsp;&nbsp; [Email](mailto:ahmedislamfaroukabbas@gmail.com)
+
+<p>
+<a href="https://ahmedislamfarouk.github.io/Portfolio/#code">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/code-still.webp">
+    <img src="assets/code.webp" width="100%" alt="Seven towers above the clouds, each spelling a language in its lit windows: R, Java, TypeScript, Python, SQL, C++ and JavaScript. Beside them, what I build: models, robots and sensors, back ends, web apps, and running it all.">
+  </picture>
+</a>
+</p>
 
 <p><a href="https://ahmedislamfarouk.github.io/Portfolio/#work"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/swarm-still.webp"><img src="assets/swarm.webp" width="50%" alt="SkyVision, built with James Madison University: five simulated drones map a neighbourhood together."></picture></a><a href="https://ahmedislamfarouk.github.io/Portfolio/#work"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/circle-still.webp"><img src="assets/circle.webp" width="50%" alt="Don't hover, circle: a hovering drone uses 168.5 watts, one flying a slow circle uses 129.7."></picture></a></p>
 
