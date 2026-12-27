@@ -1,10 +1,34 @@
+<p>
+<a href="https://ahmedislamfarouk.github.io/Portfolio/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
+    <img src="assets/hero.webp" width="100%" alt="Drones light up the name Ahmed Badr over a city at sunset. I teach machines to see.">
+  </picture>
+</a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ahmed-islam-a92b20262/) 
+I'm doing an M.Sc. in AI at Alamein International University. I work on computer vision, and on drones that work as a team.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+**[Fly through my portfolio](https://ahmedislamfarouk.github.io/Portfolio/)** &nbsp;&nbsp; [CV](https://ahmedislamfarouk.github.io/Portfolio/cv/) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/ahmed-islam-a92b20262) &nbsp;&nbsp; [Email](mailto:ahmedislamfaroukabbas@gmail.com)
 
+<p><a href="https://ahmedislamfarouk.github.io/Portfolio/#work"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/swarm-still.webp"><img src="assets/swarm.webp" width="50%" alt="SkyVision, built with James Madison University: five simulated drones map a neighbourhood together."></picture></a><a href="https://ahmedislamfarouk.github.io/Portfolio/#work"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/circle-still.webp"><img src="assets/circle.webp" width="50%" alt="Don't hover, circle: a hovering drone uses 168.5 watts, one flying a slow circle uses 129.7."></picture></a></p>
 
+<p>
+<a href="https://ahmedislamfarouk.github.io/Portfolio/#experience">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cart-still.webp">
+    <img src="assets/cart.webp" width="100%" alt="Eyes for a self-driving golf cart, James Madison University, summer 2025: people on a path, each tracked in a 3D box.">
+  </picture>
+</a>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>
+<a href="https://ahmedislamfarouk.github.io/Portfolio/#medals">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/medal-still.webp">
+    <img src="assets/medal.webp" width="100%" alt="Medal of Excellence, from the President of Egypt, July 2024.">
+  </picture>
+</a>
+</p>
+
+Code to read: [dual-oracle-vos](https://github.com/ahmedislamfarouk/dual-oracle-vos), from my video segmentation paper, and [this portfolio](https://github.com/ahmedislamfarouk/Portfolio).
