@@ -7,14 +7,16 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/screen-dark-small.webp">
     <source media="(max-width: 600px)" srcset="assets/screen-light-small.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/screen-dark.webp">
-    <img src="assets/screen-light.webp" width="100%" alt="A contribution graph that plays like a screen. It spells Ahmed Badr, a drone flies through the letters, and routes cross a map from Alamein, Egypt to each internship: the University of Louisville, Virginia Tech, James Madison University and SOUP Growth in the UK. It ends with a drone swarm and a gold medal.">
+    <img src="assets/screen-light.webp" width="100%" alt="A contribution graph that plays like a screen. It spells Ahmed Badr, I teach machines to see. A drone flies through the letters, and routes cross a map from Alamein, Egypt to each internship: Louisville 2024, Virginia Tech 2025, James Madison 2025 and SOUP Growth in the UK, 2026. Then SkyVision, five drones and one map, the tools I use, an M.Sc. in AI, 43 taekwondo medals, and the Medal of Excellence from the President of Egypt.">
   </picture>
 </a>
 
 <p align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/icons-dark-small.svg">
+    <source media="(max-width: 600px)" srcset="assets/icons-light-small.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/icons-dark.svg">
-    <img src="assets/icons-light.svg" width="440" alt="Python, TypeScript, C++, Java, R, PyTorch, TensorFlow, OpenCV, ROS 2, FastAPI, React, Next.js, Three.js, PostgreSQL, Docker, Kafka, AWS and Linux">
+    <img src="assets/icons-light.svg" width="100%" alt="Python, TypeScript, JavaScript, C++, Java, R, Bash, HTML, CSS, PyTorch, TensorFlow, Keras, scikit-learn, OpenCV, NumPy, pandas, Jupyter, Streamlit, React, Next.js, Three.js, Node.js, FastAPI, Flask, PostgreSQL, Supabase, LaTeX, ROS 2, Arduino, Linux, Docker, Kafka, AWS, Git, GitHub and GitHub Actions">
   </picture>
 </p>
 
@@ -35,6 +37,6 @@
 | **Virginia Tech**, spring 2025 | Search that finds past student projects by meaning, even inside diagrams |
 | **University of Louisville**, summer 2024 | Finding kidney transplant rejection without a biopsy. Third place at Research!Louisville |
 
-<sub>Tool icons: <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT)</sub>
+<sub>Tool icons: <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> and <a href="https://github.com/devicons/devicon">Devicon</a> (MIT)</sub>
 
 </details>
