@@ -7,7 +7,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/screen-dark-small.webp">
     <source media="(max-width: 600px)" srcset="assets/screen-light-small.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/screen-dark.webp">
-    <img src="assets/screen-light.webp" width="100%" alt="A contribution graph that plays like a screen. It spells Ahmed Badr, I teach machines to see. A drone flies through the letters, and routes cross a map from Alamein, Egypt to each internship: Louisville 2024, Virginia Tech 2025, James Madison 2025 and SOUP Growth in the UK, 2026. Then SkyVision, five drones and one map, the tools I use, an M.Sc. in AI, 43 taekwondo medals, and the Medal of Excellence from the President of Egypt.">
+    <img src="assets/screen-light.webp" width="100%" alt="A contribution graph that plays like a screen. It spells Ahmed Badr, I teach machines to see. A drone flies through the letters, and routes cross a map from Alamein, Egypt to each internship: Louisville 2024, Virginia Tech 2025, James Madison 2025 and SOUP Growth in the UK, 2026. At Louisville, scans, genes and lab tests become one answer. At Virginia Tech, a search finds pages by meaning and reads diagrams. At SOUP, competitor ads are watched every day, Compliance Cat checks bookings and WhatsApp phones run on autopilot. Then SkyVision, five drones and one map, the tools I use, an M.Sc. in AI, 43 taekwondo medals, and the Medal of Excellence from the President of Egypt.">
   </picture>
 </a>
 
@@ -32,10 +32,10 @@
 
 | | |
 | :-- | :-- |
-| **SOUP Growth**, UK, 2026 | Automation that checks competitor ads every day and reports what changed |
+| **SOUP Growth**, UK, 2026 | Automation: a daily watch on competitor ads, Compliance Cat, which checks every booking against the diary, and WhatsApp phones that run on their own |
 | **James Madison University**, summer 2025 | Eyes for a self-driving golf cart: finds people and tracks them in 3D |
-| **Virginia Tech**, spring 2025 | Search that finds past student projects by meaning, even inside diagrams |
-| **University of Louisville**, summer 2024 | Finding kidney transplant rejection without a biopsy. Third place at Research!Louisville |
+| **Virginia Tech**, spring 2025 | Search that finds past student projects by meaning, even inside their diagrams |
+| **University of Louisville**, summer 2024 | Finding kidney transplant rejection without a biopsy, from scans, genes and lab tests together. Third place at Research!Louisville |
 
 <sub>Tool icons: <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> and <a href="https://github.com/devicons/devicon">Devicon</a> (MIT)</sub>
 
