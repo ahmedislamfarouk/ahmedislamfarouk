@@ -1,27 +1,40 @@
-### Hi, I'm Ahmed
-
-I teach machines to see. I'm doing an M.Sc. in AI at Alamein International University in Egypt, working on computer vision and on drones that work as a team.
-
-<a href="https://ahmedislamfarouk.github.io/Portfolio/#experience">
+<a href="https://ahmedislamfarouk.github.io/Portfolio/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-small.svg">
-    <source media="(max-width: 600px)" srcset="assets/map-light-small.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
-    <img src="assets/map-light.svg" width="100%" alt="Map of where I have worked: from Alamein, Egypt to the University of Louisville in 2024, then Virginia Tech (from home) and James Madison University in 2025.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/still-dark-small.webp">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/still-light-small.webp">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/still-dark.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/still-light.webp">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/screen-dark-small.webp">
+    <source media="(max-width: 600px)" srcset="assets/screen-light-small.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/screen-dark.webp">
+    <img src="assets/screen-light.webp" width="100%" alt="A contribution graph that plays like a screen. It spells Ahmed Badr, a drone flies through the letters, and routes cross a map from Alamein, Egypt to each internship: the University of Louisville, Virginia Tech, James Madison University and SOUP Growth in the UK. It ends with a drone swarm and a gold medal.">
   </picture>
 </a>
 
-| Internship | What I built |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icons-dark.svg">
+    <img src="assets/icons-light.svg" width="440" alt="Python, TypeScript, C++, Java, R, PyTorch, TensorFlow, OpenCV, ROS 2, FastAPI, React, Next.js, Three.js, PostgreSQL, Docker, Kafka, AWS and Linux">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://ahmedislamfarouk.github.io/Portfolio/"><b>Portfolio</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://ahmedislamfarouk.github.io/Portfolio/cv/"><b>CV</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ahmed-islam-a92b20262"><b>LinkedIn</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://ahmedislamfarouk.github.io/Portfolio/#contact"><b>Contact</b></a>
+</p>
+
+<details>
+<summary>The internships, in words</summary>
+
+| | |
 | :-- | :-- |
-| **SOUP Growth**<br>2026 | Automation that checks competitor ads every day, keeps every version and reports what changed |
-| **James Madison University**<br>Summer 2025 | Eyes for a self-driving golf cart: it finds people, measures how far away they are and tracks them in 3D |
-| **Virginia Tech**<br>Spring 2025, from home | A search engine that finds past student projects by meaning, even inside diagrams |
-| **University of Louisville**<br>Summer 2024 | Detecting kidney transplant rejection without a biopsy. Third place at Research!Louisville |
+| **SOUP Growth**, UK, 2026 | Automation that checks competitor ads every day and reports what changed |
+| **James Madison University**, summer 2025 | Eyes for a self-driving golf cart: finds people and tracks them in 3D |
+| **Virginia Tech**, spring 2025 | Search that finds past student projects by meaning, even inside diagrams |
+| **University of Louisville**, summer 2024 | Finding kidney transplant rejection without a biopsy. Third place at Research!Louisville |
 
-**Graduation project:** SkyVision, a drone swarm that splits up a neighbourhood, looks for fires and maps it together. Built with James Madison University.
+<sub>Tool icons: <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT)</sub>
 
-**Medal of Excellence** from the President of Egypt, July 2024. And 43 more medals from taekwondo, with first place at the African Games.
-
-**I use** Python most of the time, with PyTorch, OpenCV, ROS 2, FastAPI and Docker. TypeScript, React and Next.js for the web. C++, Java, SQL and R when the job needs them.
-
-[Portfolio](https://ahmedislamfarouk.github.io/Portfolio/) &nbsp;&nbsp; [CV](https://ahmedislamfarouk.github.io/Portfolio/cv/) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/ahmed-islam-a92b20262) &nbsp;&nbsp; [Email](mailto:ahmedislamfaroukabbas@gmail.com)
+</details>
